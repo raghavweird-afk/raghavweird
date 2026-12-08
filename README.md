@@ -1,6 +1,6 @@
-# Hi, I am YOUR NAME
+# Hi, I am Raghav kumar jha
 
-I am a student at YOUR UNIVERSITY and an aspiring
+I am a student at Kr Mangalam university and an aspiring
 software developer.
 
 ## Technical Skills
@@ -16,8 +16,8 @@ software developer.
 
 ## My Projects
 
-[DeveloperPortfolio](https://github.com/YOUR_USERNAME/DeveloperPortfolio)
+[DeveloperPortfolio](https://github.com/raghavweird-afk/DeveloperPortfolio)
 
 ## Connect With Me
 
-[LinkedIn](YOUR_LINKEDIN_URL)
+[LinkedIn](https://www.linkedin.com/in/raghav-jha-ba6721430/)
